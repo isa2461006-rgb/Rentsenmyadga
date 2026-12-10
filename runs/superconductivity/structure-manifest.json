@@ -1,0 +1,67 @@
+﻿{
+    "status":  "Structure files only; no QE input generated and no calculation run.",
+    "source":  "Capstone PDF structure section; paper DOI 10.1038/nphys2181",
+    "structure":  "six C atoms plus one Li at the hollow site",
+    "nat":  7,
+    "ntyp":  2,
+    "known_settings":  {
+                           "functional":  "LDA",
+                           "pseudopotential_type":  "norm-conserving",
+                           "ecutwfc_ry":  65
+                       },
+    "missing_qe_settings":  [
+                                "ecutrho",
+                                "nbnd",
+                                "smearing type and width",
+                                "DOS k-grid",
+                                "other stage-specific QE input settings"
+                            ],
+    "systems":  [
+                    {
+                        "name":  "mono-lic6",
+                        "a_angstrom":  4.26,
+                        "c_angstrom":  20.0,
+                        "h_angstrom":  1.83,
+                        "cell_height_note":  "Educational starting value; vacuum convergence not checked.",
+                        "scf_grid":  [
+                                         14,
+                                         14,
+                                         1
+                                     ],
+                        "phonon_q_grid":  [
+                                              12,
+                                              12,
+                                              1
+                                          ],
+                        "epc_k_grid":  "up to 40 x 40 x 1",
+                        "nat":  7,
+                        "cif":  "runs\\superconductivity\\mono-lic6\\structure.cif",
+                        "qe_input_generated":  false
+                    },
+                    {
+                        "name":  "bulk-lic6",
+                        "a_angstrom":  4.29,
+                        "c_angstrom":  3.66,
+                        "h_angstrom":  1.83,
+                        "cell_height_note":  "c = 2h for the alpha-alpha stacking described in the capstone.",
+                        "scf_grid":  [
+                                         12,
+                                         12,
+                                         10
+                                     ],
+                        "phonon_q_grid":  [
+                                              6,
+                                              6,
+                                              6
+                                          ],
+                        "epc_k_grid":  [
+                                           30,
+                                           30,
+                                           25
+                                       ],
+                        "nat":  7,
+                        "cif":  "runs\\superconductivity\\bulk-lic6\\structure.cif",
+                        "qe_input_generated":  false
+                    }
+                ]
+}
