@@ -40,3 +40,9 @@ __pycache__/
 **/__pycache__/
 .pytest_cache/
 *.py[cod]
+
+# Local QE example helpers; keep untracked until reviewed
+runs/graphene/bands/plot-bands.ipynb
+runs/graphene/bands/run.sh
+runs/graphene/edos/plot-dos.ipynb
+runs/graphene/edos/run.sh
