@@ -1,0 +1,42 @@
+# QE outputs and scratch
+runs/**/tmp/
+*.save/
+*.wfc*
+*.mix*
+# Large raw outputs may be archived separately; preserve references and hashes
+.DS_Store
+.env
+*.key
+# OpenClaw personal workspace data
+DREAMS.md
+IDENTITY.md
+SOUL.md
+USER.md
+memory/
+.openclaw/
+
+# Downloaded references and third-party skills
+references/
+skills/
+
+# QE raw outputs and local pseudopotentials
+runs/**/*.out
+runs/**/*.xml
+runs/**/*.save/
+runs/superconductivity/pseudo/*.UPF
+
+# Additional secrets
+.env.*
+*.pem
+
+# Reference calculation outputs
+runs/**/reference/
+
+# All local QE pseudopotential binaries
+runs/**/pseudo/*.UPF
+
+# Python cache and pytest cache
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+*.py[cod]
